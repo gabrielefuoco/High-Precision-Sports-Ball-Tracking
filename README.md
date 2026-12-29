@@ -1,5 +1,14 @@
 # High-Precision Sports Ball Tracking
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=white" alt="Ultralytics" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" /><br/>
+  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&amp;logo=roboflow&amp;logoColor=white" alt="Roboflow" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
+</p>
+
 Detection and tracking of a football in video, built for the hard case: a small, fast object that is often occluded, blurry, or out of frame. A YOLO11s detector is kept deliberately simple; most of the accuracy comes from a post-processing pipeline that turns per-frame detections into a physically plausible trajectory.
 
 ## Table of contents
