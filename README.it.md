@@ -1,5 +1,14 @@
 # High-Precision Sports Ball Tracking
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=white" alt="Ultralytics" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" /><br/>
+  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&amp;logo=roboflow&amp;logoColor=white" alt="Roboflow" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
+</p>
+
 Rilevamento e tracciamento di un pallone da calcio in video, costruito per il caso difficile: un oggetto piccolo e veloce, spesso occluso, mosso o fuori campo. Il detector YOLO11s è volutamente semplice; la maggior parte dell'accuratezza viene da una pipeline di post-processing che trasforma le detection per-frame in una traiettoria fisicamente plausibile.
 
 ## Indice
